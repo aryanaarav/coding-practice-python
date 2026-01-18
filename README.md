@@ -1,2 +1,11 @@
-# coding-practice-python
-Python coding practice including data structures, algorithms, and problem-solving exercises.
+# Python Coding Practice
+
+This repository contains Python practice problems and solutions focused on improving problem-solving and coding skills.
+
+## Areas Covered
+- Data Structures & Algorithms
+- Python fundamentals
+- Mathematical problem solving
+
+## Purpose
+To build strong Python foundations useful for data science and software development.
