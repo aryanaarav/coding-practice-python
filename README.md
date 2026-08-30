@@ -6,6 +6,7 @@ This repository contains Python practice problems and solutions focused on impro
 - Data Structures & Algorithms
 - Python fundamentals
 - Mathematical problem solving
+- SQL Programming
 
 ## Purpose
 To build strong Python foundations useful for data science and software development.
